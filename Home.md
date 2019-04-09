@@ -2,7 +2,7 @@
 
 ## Zasady pobierania na Android Studio
 Za pierwszym razem najlepiej skorzystać z VCS -> Checkout from Version Control  
-Wpisać repozytorium: https://github.com/Michal-Madarasz/simulator_app.git
+Wpisać repozytorium: https://github.com/Michal-Madarasz/triage_app.git
 
 ## Utworzenie własnego brancha na start
 VCS -> Git -> Branches -> +New Branches  
